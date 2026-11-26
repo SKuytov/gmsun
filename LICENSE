@@ -1,21 +1,86 @@
-MIT License
+PROPRIETARY SOFTWARE — ALL RIGHTS RESERVED
 
-Copyright (c) 2026 Salim Kuytov
+Copyright (c) 2026 Salim Kuytov.
+All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Scope
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This notice applies to the original source code, object code,
+documentation, and other copyright-protected materials in this
+repository to the extent that the relevant rights are owned by
+Salim Kuytov (the "Proprietary Materials").
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+It does not replace or restrict licences applicable to third-party
+materials, or rights validly granted under an earlier licence.
+
+2. Reservation of Rights
+
+Except as expressly authorised in a separate written agreement
+with Salim Kuytov, or as permitted by applicable law, no permission
+is granted to use, reproduce, modify, adapt, distribute, publish,
+sublicense, sell, rent, lease, or otherwise exploit the Proprietary
+Materials.
+
+Without such authorisation, this includes deploying or operating
+the Proprietary Materials for personal, internal business,
+production, commercial, hosted-service, or software-as-a-service use.
+
+Possession of, or access to, the Proprietary Materials does not
+by itself grant a licence or transfer ownership of any
+intellectual property rights.
+
+3. Separate Written Authorisation
+
+Any permitted use must be governed by a separate written agreement
+with Salim Kuytov specifying the applicable rights and conditions.
+
+No right to receive updates, maintenance, technical support,
+hosting, or future versions is granted by this notice.
+
+4. Third-Party Materials
+
+Third-party software, libraries, components, and other materials
+remain subject to their respective licences and notices.
+
+No ownership of third-party materials is claimed by this notice.
+
+5. Earlier Releases
+
+Materials previously made available under the MIT License or
+another licence remain subject to any rights validly granted
+under that licence.
+
+This notice does not retrospectively revoke or restrict those
+rights. It applies only to the extent that the relevant rights
+have not already been granted under another applicable licence.
+
+6. Hosting Platform and Mandatory Rights
+
+Nothing in this notice restricts rights necessarily granted under
+the applicable terms of the platform hosting this repository.
+
+Nothing in this notice excludes or restricts any right or
+exception that cannot lawfully be excluded or restricted,
+including applicable statutory rights relating to computer
+programs.
+
+7. No Trademark Licence
+
+No licence to use any trademark, trade name, logo, or other brand
+identifier owned by Salim Kuytov is granted by this notice.
+
+8. Disclaimer
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, AND EXCEPT AS
+EXPRESSLY PROVIDED IN A SEPARATE WRITTEN AGREEMENT, THE PROPRIETARY
+MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTIES OF ANY KIND,
+WHETHER EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE,
+AND NON-INFRINGEMENT.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, SALIM KUYTOV
+SHALL NOT BE LIABLE FOR DAMAGES OR OTHER LIABILITY ARISING FROM
+ACCESS TO OR USE OF THE PROPRIETARY MATERIALS.
+
+Any liability that cannot lawfully be excluded or restricted
+remains unaffected.
